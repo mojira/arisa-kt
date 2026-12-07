@@ -2,7 +2,7 @@ plugins {
     kotlin("jvm") version "2.4.21"
     id("org.jlleitschuh.gradle.ktlint") version "11.5.0"
     application
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("plugin.serialization") version "2.5.0"
 }
 
 group = "io.github.mojira"
